@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<title>Launcher</title>
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pasek">
+<meta name="theme-color" content="#0b0b0f">
+<style>
+:root{--bg:#0b0b0f;--card:#17171d;--line:#2a2a33;--ink:#f4f4f6;--muted:#8d8d99;--acc:#3b82f6;--danger:#ff6b6b;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:light){:root{--bg:#f2f2f6;--card:#fff;--line:#dcdce3;--ink:#111;--muted:#6b6b76}}
+*{box-sizing:border-box}
+html{height:100%;background:var(--bg)}
+body{margin:0;min-height:100%;background:var(--bg);color:var(--ink);font:500 16px/1.4 -apple-system,BlinkMacSystemFont,"SF Pro Text",system-ui,sans-serif;-webkit-text-size-adjust:100%}
+body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:5}
+.wrap{max-width:520px;margin:0 auto;padding:28px 20px 40px}
+h1{font-size:26px;margin:8px 0 4px;letter-spacing:-.02em}
+p.sub{color:var(--muted);margin:0 0 22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;margin-bottom:14px}
+.btn{display:block;width:100%;border:0;border-radius:14px;padding:15px 16px;font:700 17px/1.2 inherit;font-family:inherit;background:var(--acc);color:#fff;cursor:pointer;text-align:center}
+.btn.sec{background:transparent;color:var(--ink);border:1px solid var(--line);margin-top:10px}
+.btn.del{background:transparent;color:var(--danger);font-size:14px;font-weight:600;margin-top:4px}
+.seg{display:flex;gap:4px;padding:4px;background:var(--bg);border:1px solid var(--line);border-radius:14px;margin-bottom:12px}
+.seg label{flex:1;display:flex;cursor:pointer}
+.seg input{position:absolute;opacity:0;pointer-events:none}
+.seg span{flex:1;display:flex;align-items:center;justify-content:center;text-align:center;padding:10px 6px;border-radius:10px;font-size:14px;font-weight:600;color:var(--muted)}
+.seg input:checked+span{background:var(--acc);color:#fff}
+textarea{width:100%;height:160px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:12px;font:13px/1.4 ui-monospace,Menlo,monospace;resize:vertical}
+label.file{display:block;border:1.5px dashed var(--line);border-radius:14px;padding:18px;text-align:center;color:var(--muted);cursor:pointer}
+label.file input{display:none}
+.meta{color:var(--muted);font-size:14px;margin:6px 0 16px;word-break:break-all}
+.hide{display:none}
+.err{color:var(--danger);font-size:14px;margin-top:8px;min-height:18px}
+.seg{display:none}
+.opt{display:flex;align-items:center;gap:10px;margin:0 0 12px;color:var(--muted);font-size:14px;line-height:1.3}
+.opt input{width:20px;height:20px;accent-color:var(--acc);flex:none}
+</style>
+</head>
+<body>
+<div class="wrap" id="ui">
+  <h1>Launcher</h1>
+  <p class="sub" id="sub">Wgraj lub wklej HTML, który ma się uruchomić.</p>
+
+  <div class="card hide" id="prev">
+    <b>Wczytać to samo co ostatnio?</b>
+    <div class="meta" id="prevMeta"></div>
+    <div class="seg">
+        <label><input type="radio" name="modeOld" value="full" checked><span>Pełny ekran</span></label>
+        <label><input type="radio" name="modeOld" value="bar"><span>Czarny pasek u góry</span></label>
+      </div>
+    <label class="opt"><input type="checkbox" id="isoOld" checked><span>Izolowana ramka (origin „null”, jak z pliku na PC) – zalecane</span></label>
+    <button class="btn" id="useOld">Tak, wczytaj</button>
+    <button class="btn sec" id="newOne">Nie, wgram inny</button>
+    <button class="btn del" id="wipe">Usuń zapisany plik</button>
+  </div>
+
+  <div id="upl">
+    <div class="card">
+      <div class="seg">
+        <label><input type="radio" name="mode" value="full" checked><span>Pełny ekran</span></label>
+        <label><input type="radio" name="mode" value="bar"><span>Czarny pasek u góry</span></label>
+      </div>
+      <label class="opt"><input type="checkbox" id="iso" checked><span>Izolowana ramka (origin „null”, jak z pliku na PC) – zalecane</span></label>
+      <label class="file"><input type="file" id="file" accept=".html,.htm,text/html">Stuknij, aby wybrać plik HTML</label>
+    </div>
+    <div class="card">
+      <textarea id="paste" placeholder="…albo wklej tu kod HTML"></textarea>
+      <button class="btn sec" id="go">Zapisz i uruchom</button>
+    </div>
+  </div>
+  <div class="err" id="err"></div>
+</div>
+
+<script>
+(function(){
+  // --- storage (IndexedDB, z awaryjnym localStorage) ---
+  var DB='launcher-db',ST='kv',KEY='app';
+  function open(){return new Promise(function(res,rej){
+    if(!window.indexedDB)return rej();
+    var r=indexedDB.open(DB,1);
+    r.onupgradeneeded=function(){r.result.createObjectStore(ST)};
+    r.onsuccess=function(){res(r.result)};r.onerror=function(){rej(r.error)};
+  })}
+  function get(){return open().then(function(db){return new Promise(function(res,rej){
+    var q=db.transaction(ST).objectStore(ST).get(KEY);q.onsuccess=function(){res(q.result||null)};q.onerror=rej})})
+    .catch(function(){try{return JSON.parse(localStorage.getItem('launcher-app')||'null')}catch(e){return null}})}
+  function put(v){return open().then(function(db){return new Promise(function(res,rej){
+    var t=db.transaction(ST,'readwrite');t.objectStore(ST).put(v,KEY);t.oncomplete=res;t.onerror=rej})})
+    .catch(function(){localStorage.setItem('launcher-app',JSON.stringify(v))})}
+  function del(){return open().then(function(db){return new Promise(function(res){
+    var t=db.transaction(ST,'readwrite');t.objectStore(ST).delete(KEY);t.oncomplete=res})})
+    .catch(function(){}).then(function(){try{localStorage.removeItem('launcher-app')}catch(e){}})}
+
+  var $=function(i){return document.getElementById(i)};
+  var current=null; // plik czekający na uruchomienie
+
+  // --- pełny ekran: podmienia całą stronę ---
+  function launchFull(html){
+    document.open();document.write(html);document.close();
+  }
+
+  // --- shim wstrzykiwany do ramki (ramka nie ma dostępu do własnego storage) ---
+  function shim(LS){
+    var P=window.parent,pend={},seq=0;
+    function rpc(op,args){return new Promise(function(res,rej){var id=++seq;pend[id]=[res,rej];P.postMessage({__zbB:1,id:id,op:op,args:args},'*')})}
+    window.addEventListener('message',function(e){
+      var d=e.data;if(e.source!==P||!d||!d.__zbR)return;
+      var p=pend[d.id];if(!p)return;delete pend[d.id];
+      if(d.err)p[1](new Error(d.err));else p[0](d.res);
+    });
+    // localStorage: migawka wczytana synchronicznie + zapis do rodzica
+    var data=LS||{},timer=null;
+    function flush(){clearTimeout(timer);timer=setTimeout(function(){rpc('ls',data).catch(function(){})},200)}
+    var ls={
+      getItem:function(k){return Object.prototype.hasOwnProperty.call(data,k)?data[k]:null},
+      setItem:function(k,v){data[k]=String(v);flush()},
+      removeItem:function(k){delete data[k];flush()},
+      clear:function(){data={};flush()},
+      key:function(i){return Object.keys(data)[i]||null}
+    };
+    Object.defineProperty(ls,'length',{get:function(){return Object.keys(data).length}});
+    var ss={},sd={};
+    ss={getItem:function(k){return Object.prototype.hasOwnProperty.call(sd,k)?sd[k]:null},setItem:function(k,v){sd[k]=String(v)},removeItem:function(k){delete sd[k]},clear:function(){sd={}},key:function(i){return Object.keys(sd)[i]||null}};
+    Object.defineProperty(ss,'length',{get:function(){return Object.keys(sd).length}});
+    try{Object.defineProperty(window,'localStorage',{value:ls,configurable:true})}catch(e){}
+    try{Object.defineProperty(window,'sessionStorage',{value:ss,configurable:true})}catch(e){}
+
+    // minimalny indexedDB (open / transaction / objectStore: get, put, add, delete, clear) przez rodzica
+    function fire(o,t,ev){var h=o['on'+t];if(typeof h==='function')h.call(o,ev||{type:t,target:o})}
+    function Req(){this.result=undefined;this.error=null;this.readyState='pending'}
+    function Tx(db){this._db=db;this._n=0;this._end=false;var s=this;setTimeout(function(){s._check()},0)}
+    Tx.prototype._check=function(){if(this._n===0&&!this._end){this._end=true;var s=this;setTimeout(function(){fire(s,'complete')},0)}};
+    Tx.prototype.objectStore=function(n){return new Store(this,n)};
+    Tx.prototype.abort=function(){this._end=true;fire(this,'abort')};
+    function Store(tx,n){this._tx=tx;this.name=n}
+    ['get','put','add','delete','clear','count','getAll','getAllKeys'].forEach(function(op){
+      Store.prototype[op]=function(){
+        var tx=this._tx,r=new Req(),a=[].slice.call(arguments);
+        tx._n++;
+        rpc('idb',{op:op,db:tx._db.name,store:this.name,args:a}).then(function(v){
+          r.result=v;r.readyState='done';tx._n--;
+          fire(r,'success',{type:'success',target:r});tx._check();
+        },function(e){
+          r.error=e;r.readyState='done';tx._n--;tx._end=true;
+          fire(r,'error',{type:'error',target:r});fire(tx,'error',{type:'error',target:tx});fire(tx,'abort');
+        });
+        return r;
+      };
+    });
+    function Db(name,ver){this.name=name;this.version=ver;this.objectStoreNames={contains:function(){return true}}}
+    Db.prototype.createObjectStore=function(n){return new Store(new Tx(this),n)};
+    Db.prototype.transaction=function(){return new Tx(this)};
+    Db.prototype.close=function(){};
+    var fake={
+      open:function(name,ver){
+        var r=new Req();ver=ver||1;
+        rpc('open',{db:name,ver:ver}).then(function(old){
+          var db=new Db(name,ver);r.result=db;r.readyState='done';
+          if(old<ver)fire(r,'upgradeneeded',{type:'upgradeneeded',target:r,oldVersion:old,newVersion:ver});
+          fire(r,'success',{type:'success',target:r});
+        },function(e){r.error=e;fire(r,'error',{type:'error',target:r})});
+        return r;
+      },
+      deleteDatabase:function(name){var r=new Req();rpc('deldb',{db:name}).then(function(){fire(r,'success')},function(){fire(r,'error')});return r}
+    };
+    try{Object.defineProperty(window,'indexedDB',{value:fake,configurable:true})}catch(e){}
+  }
+
+  // --- parent: magazyn dla ramki (osobny od storage ramki, bo ta go nie ma) ---
+  var BDB=null;
+  function bopen(){
+    if(BDB)return BDB;
+    BDB=new Promise(function(res,rej){
+      if(!window.indexedDB)return rej(new Error('no idb'));
+      var r=indexedDB.open('launcher-bridge',1);
+      r.onupgradeneeded=function(){r.result.createObjectStore('kv')};
+      r.onsuccess=function(){res(r.result)};r.onerror=function(){rej(r.error)};
+    });
+    return BDB;
+  }
+  var memKV={};
+  function bget(k){return bopen().then(function(db){return new Promise(function(res,rej){
+    var q=db.transaction('kv').objectStore('kv').get(k);q.onsuccess=function(){res(q.result)};q.onerror=function(){rej(q.error)}})})
+    .catch(function(){return memKV[k]})}
+  function bput(k,v){return bopen().then(function(db){return new Promise(function(res,rej){
+    var t=db.transaction('kv','readwrite');t.objectStore('kv').put(v,k);t.oncomplete=function(){res()};t.onerror=function(){rej(t.error)};t.onabort=function(){rej(t.error)}})})
+    .catch(function(){memKV[k]=v})}
+  function bdel(k){return bopen().then(function(db){return new Promise(function(res){
+    var t=db.transaction('kv','readwrite');t.objectStore('kv').delete(k);t.oncomplete=function(){res()};t.onerror=function(){res()}})})
+    .catch(function(){delete memKV[k]})}
+  function bkeys(prefix){return bopen().then(function(db){return new Promise(function(res,rej){
+    var q=db.transaction('kv').objectStore('kv').getAllKeys();q.onsuccess=function(){res(q.result.filter(function(k){return String(k).indexOf(prefix)===0}))};q.onerror=function(){rej(q.error)}})})
+    .catch(function(){return Object.keys(memKV).filter(function(k){return k.indexOf(prefix)===0})})}
+
+  var bridgeApp='',bridgeFrame=null;
+  function handle(m){
+    var a=m.args,p=bridgeApp;
+    if(m.op==='ls')return bput(p+'|ls',a);
+    if(m.op==='open')return bget(p+'|ver|'+a.db).then(function(v){var old=v||0;return bput(p+'|ver|'+a.db,Math.max(old,a.ver)).then(function(){return old})});
+    if(m.op==='deldb')return bkeys(p+'|'+a.db+'|').then(function(ks){return Promise.all(ks.map(bdel))}).then(function(){return bdel(p+'|ver|'+a.db)});
+    if(m.op==='idb'){
+      var pre=p+'|'+a.db+'|'+a.store+'|',x=a.args;
+      switch(a.op){
+        case 'get':return bget(pre+JSON.stringify(x[0]));
+        case 'put':case 'add':return bput(pre+JSON.stringify(x[1]),x[0]).then(function(){return x[1]});
+        case 'delete':return bdel(pre+JSON.stringify(x[0]));
+        case 'clear':return bkeys(pre).then(function(ks){return Promise.all(ks.map(bdel))});
+        case 'count':return bkeys(pre).then(function(ks){return ks.length});
+        case 'getAllKeys':return bkeys(pre).then(function(ks){return ks.map(function(k){return JSON.parse(String(k).slice(pre.length))})});
+        case 'getAll':return bkeys(pre).then(function(ks){return Promise.all(ks.map(bget))});
+      }
+    }
+    return Promise.reject(new Error('unknown op'));
+  }
+  window.addEventListener('message',function(e){
+    var m=e.data;
+    if(!bridgeFrame||e.source!==bridgeFrame.contentWindow||!m||!m.__zbB)return;
+    var src=e.source;
+    Promise.resolve().then(function(){return handle(m)}).then(function(res){src.postMessage({__zbR:1,id:m.id,res:res},'*')},function(err){src.postMessage({__zbR:1,id:m.id,err:String(err&&err.message||err)},'*')});
+  });
+
+  function inject(html,ls){
+    var code='<script>('+shim.toString()+')('+JSON.stringify(ls||{}).replace(/</g,'\\u003c').replace(/\u2028/g,'\\u2028').replace(/\u2029/g,'\\u2029')+');<\/script>';
+    var m=/<head[^>]*>/i.exec(html);
+    if(m)return html.slice(0,m.index+m[0].length)+code+html.slice(m.index+m[0].length);
+    var d=/<!doctype[^>]*>/i.exec(html);
+    if(d)return html.slice(0,d.index+d[0].length)+code+html.slice(d.index+d[0].length);
+    return code+html;
+  }
+
+  // --- czarny pasek u góry: aplikacja w ramce pod wyspą i zegarem ---
+  function launchBar(html,name,iso){
+    try{if(navigator.storage&&navigator.storage.persist)navigator.storage.persist()}catch(e){}
+    [].forEach.call(document.querySelectorAll('style'),function(s){s.remove()});
+    var theme=document.querySelector('meta[name="theme-color"]');
+    if(theme)theme.content='#000000';
+
+    var css=document.createElement('style');
+    css.textContent='html,body{margin:0;padding:0;height:100%;overflow:hidden;background:#121214}'+
+      '#box{position:fixed;left:0;right:0;bottom:0;top:0;background:#121214;overflow:hidden}'+
+      '#box iframe{display:block;width:100%;height:100%;border:0}';
+    document.head.appendChild(css);
+
+    var box=document.createElement('div');box.id='box';
+    var frame=document.createElement('iframe');
+    frame.setAttribute('allow','autoplay; fullscreen; camera; microphone; geolocation; clipboard-read; clipboard-write; encrypted-media; picture-in-picture');
+    document.body.innerHTML='';
+    document.body.appendChild(box);
+    box.appendChild(frame);
+
+    // Pełna wysokość ekranu także w trybie PWA: iOS potrafi podać za małe innerHeight
+    // (brakuje ok. 62 pt) i wtedy na dole zostaje czarny pasek. Bierzemy większą z wartości.
+    function fit(){
+      if(!navigator.standalone)return;
+      var portrait=window.matchMedia('(orientation:portrait)').matches;
+      var sh=portrait?Math.max(screen.width,screen.height):Math.min(screen.width,screen.height);
+      var h=Math.max(window.innerHeight,document.documentElement.clientHeight,sh);
+      box.style.bottom='auto';box.style.height=h+'px';
+    }
+    fit();
+    window.addEventListener('resize',fit);
+    window.addEventListener('orientationchange',function(){setTimeout(fit,300)});
+    [200,600,1500,3000].forEach(function(t){setTimeout(fit,t)});
+
+    if(!iso){ // tryb zwykły: origin strony (github.io)
+      frame.srcdoc=html;return;
+    }
+    // izolowana ramka: BEZ allow-same-origin => origin "null", tak jak przy pliku z dysku
+    frame.setAttribute('sandbox','allow-scripts allow-forms allow-modals allow-popups allow-popups-to-escape-sandbox allow-downloads allow-pointer-lock allow-presentation');
+    bridgeApp='a:'+name;bridgeFrame=frame;
+    bget(bridgeApp+'|ls').then(function(ls){return ls},function(){return null}).then(function(ls){
+      frame.srcdoc=inject(html,ls);
+    });
+  }
+
+  // --- wybór trybu (domyślnie pełny ekran) ---
+  function getMode(n){return document.querySelector('input[name="'+n+'"]:checked').value}
+  function setMode(n,v){document.querySelector('input[name="'+n+'"][value="'+(v==='bar'?'bar':'full')+'"]').checked=true}
+  function launch(s){s.mode='full';if(s.iso===undefined)s.iso=true;launchBar(s.html,s.name,s.iso)}
+  function saveAndLaunch(s){put(s).then(function(){launch(s)},function(){launch(s)})}
+
+  function showSaved(s){
+    current=s;
+    setMode('modeOld',s.mode);
+    $('isoOld').checked=s.iso!==false;
+    $('prevMeta').textContent=s.name+' • zapisano '+new Date(s.at||Date.now()).toLocaleString('pl-PL')+' • '+Math.round(s.html.length/1024)+' KB';
+    $('upl').classList.add('hide');$('prev').classList.remove('hide');
+  }
+  function showUpload(){
+    current=null;
+    $('err').textContent='';
+    $('file').value='';
+    setMode('mode','full');
+    $('prev').classList.add('hide');$('upl').classList.remove('hide');
+  }
+
+  function save(name,html){
+    if(!html||!html.trim()){$('err').textContent='Brak kodu HTML.';return}
+    saveAndLaunch({name:name,html:html,at:Date.now(),mode:getMode('mode'),iso:$('iso').checked});
+  }
+
+  $('file').addEventListener('change',function(e){
+    var f=e.target.files[0];if(!f)return;
+    var r=new FileReader();r.onload=function(){save(f.name,r.result)};r.readAsText(f);
+  });
+  $('go').addEventListener('click',function(){save('wklejony kod',$('paste').value)});
+
+  $('useOld').addEventListener('click',function(){
+    if(!current)return;
+    current.mode=getMode('modeOld');
+    current.iso=$('isoOld').checked;
+    saveAndLaunch(current);
+  });
+  $('newOne').addEventListener('click',showUpload);
+  $('wipe').addEventListener('click',function(){del().then(showUpload)});
+
+  // --- start: zapytaj, czy wczytać poprzedni ---
+  get().then(function(s){
+    if(s&&s.html)showSaved(s);
+  });
+})();
+</script>
+</body>
+</html>
